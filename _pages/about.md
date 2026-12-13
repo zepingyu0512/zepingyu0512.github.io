@@ -59,7 +59,7 @@ My research focuses on understanding and improving LLMs and multimodal LLMs, wit
 
 - Locate, steer, and improve: A practical survey of actionable mechanistic interpretability in large language models
 
-  Hengyuan Zhang, Zhihao Zhang, …, **Zeping Yu**, …, Ngai Wong **Computer Science Review 2026**
+  Hengyuan Zhang, Zhihao Zhang, …, **Zeping Yu**, …, Ngai Wong **ACL 2026 (Findings)**
 
 - Back Attention: Understanding and Enhancing Multi-Hop Reasoning in Large Language Models
 
