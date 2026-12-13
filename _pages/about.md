@@ -57,6 +57,10 @@ My research focuses on understanding and improving LLMs and multimodal LLMs, wit
 
 # 📝 Publications
 
+- Locate, steer, and improve: A practical survey of actionable mechanistic interpretability in large language models
+
+  Hengyuan Zhang, Zhihao Zhang, …, **Zeping Yu**, …, Ngai Wong **Computer Science Review 2026**
+
 - Back Attention: Understanding and Enhancing Multi-Hop Reasoning in Large Language Models
 
   **Zeping Yu**, Yonatan Belinkov, Sophia Ananiadou **EMNLP 2025 (Main)**
