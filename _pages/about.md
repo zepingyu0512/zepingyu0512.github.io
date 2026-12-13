@@ -70,18 +70,13 @@ My research focuses on understanding and improving large language models. I foll
 
   PhD in Computer Science, 2023 – 2026
 
-  Supervisor: Prof. Sophia Ananiadou
-
 - **Shanghai Jiao Tong University**, China
 
   Master's degree, 2020
 
-  Supervisor: Prof. Gongshen Liu
-
 - **Shanghai Jiao Tong University**, China
 
   Bachelor's degree
-
 
 # 📝 Publications
 
