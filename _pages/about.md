@@ -29,17 +29,37 @@ My research focuses on understanding and improving large language models. I foll
 
 # 💼 Work Experience
 
-- **Huawei (TopMinds)** — Shanghai, China
+- **Huawei** — Technical Expert (Topminds)
 
-  Nov. 2026 – Present
+  Oct 2026 – Present · Full-time · Shanghai, China · On-site
 
-  Multimodal LLM post-training and multi-teacher on-policy distillation.
+  Multimodal LLM post-train, multi-teacher on-policy distillation
 
-- **Tencent** — Shanghai, China
+- **The University of Manchester** — PhD Researcher
 
-  Apr. 2020 – Apr. 2022
+  Sep 2023 – Sep 2026 · Full-time · United Kingdom · On-site
 
-  Research Scientist, NLP and Deep Learning
+  LLM & multimodal LLM post-train, mechanistic interpretability
+
+- **Tencent** — Shanghai, China · On-site
+
+  - **Research Scientist**
+
+    Apr 2020 – Mar 2022 · Full-time
+
+    Deep learning and NLP, graph neural networks
+
+  - **Research Intern**
+
+    Apr 2019 – Mar 2020 · Internship
+
+    Deep learning and NLP, graph neural networks
+
+- **Microsoft Research Asia Alumni** — Research Intern
+
+  Oct 2018 – Feb 2019 · Internship · Beijing, China · On-site
+
+  Deep learning for NLP and recommender system
 
 
 <span class='anchor' id='education'></span>
