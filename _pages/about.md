@@ -20,9 +20,9 @@ redirect_from:
 
 # 📖 About Me
 
-I currently work as a Technical Expert at Huawei (Topminds), focusing on multimodal LLM post-training and multi-teacher on-policy distillation. I received my PhD in Computer Science from the University of Manchester, supervised by Prof. Sophia Ananiadou. Previously, I worked as a Research Scientist at Tencent in Shanghai and received both my Bachelor's and Master's degrees from Shanghai Jiao Tong University, where I was supervised by Prof. Gongshen Liu.
+I currently work as a Technical Expert at Huawei (Topminds), focusing on multimodal LLM post-train and multi-teacher on-policy distillation. I received my PhD in Computer Science from the University of Manchester, supervised by Prof. Sophia Ananiadou. Previously, I worked as a Research Scientist at Tencent in Shanghai and received both my Bachelor's and Master's degrees from Shanghai Jiao Tong University, where I was supervised by Prof. Gongshen Liu.
 
-My research focuses on understanding and improving LLMs and multimodal LLMs, with a particular interest in mechanistic interpretability and post-training. I follow a diagnose-and-improve paradigm, aiming to understand how model capabilities emerge, identify the mechanisms behind their successes and failures, and translate these insights into more capable and reliable AI systems.
+My research focuses on understanding and improving LLMs and multimodal LLMs, with a particular interest in mechanistic interpretability and post-train. I follow a diagnose-and-improve paradigm, aiming to understand how model capabilities emerge, identify the mechanisms behind their successes and failures, and translate these insights into more capable and reliable AI systems.
 
 
 <span class='anchor' id='work-experience'></span>
