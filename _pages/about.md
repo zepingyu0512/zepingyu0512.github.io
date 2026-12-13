@@ -20,9 +20,47 @@ redirect_from:
 
 # 📖 About Me
 
-I received my PhD in Computer Science from the University of Manchester, supervised by Prof. Sophia Ananiadou. Previously, I worked as a Research Scientist at Tencent in Shanghai. I received both my Bachelor's and Master's degrees from Shanghai Jiao Tong University, where I was supervised by Prof. Gongshen Liu.
+I currently work at Huawei through its TopMinds program, focusing on multimodal LLM post-training and multi-teacher on-policy distillation. I received my PhD in Computer Science from the University of Manchester, supervised by Prof. Sophia Ananiadou. Previously, I worked as a Research Scientist at Tencent in Shanghai and received both my Bachelor's and Master's degrees from Shanghai Jiao Tong University, where I was supervised by Prof. Gongshen Liu.
 
 My research focuses on understanding and improving large language models. I follow a diagnose-and-improve paradigm. My research interests include mechanistic interpretability, large language models, and multimodal large language models. In particular, I am interested in understanding how model capabilities emerge, identifying the mechanisms behind their successes and failures, and translating mechanistic insights into more capable, reliable, and effective AI systems.
+
+
+<span class='anchor' id='work-experience'></span>
+
+# 💼 Work Experience
+
+- **Huawei (TopMinds)** — Shanghai, China
+
+  Nov. 2026 – Present
+
+  Multimodal LLM post-training and multi-teacher on-policy distillation.
+
+- **Tencent** — Shanghai, China
+
+  Apr. 2020 – Apr. 2022
+
+  Research Scientist, NLP and Deep Learning
+
+
+<span class='anchor' id='education'></span>
+
+# 🎓 Education
+
+- **The University of Manchester**, United Kingdom
+
+  PhD in Computer Science, 2023 – 2026
+
+  Supervisor: Prof. Sophia Ananiadou
+
+- **Shanghai Jiao Tong University**, China
+
+  Master's degree, 2020
+
+  Supervisor: Prof. Gongshen Liu
+
+- **Shanghai Jiao Tong University**, China
+
+  Bachelor's degree
 
 
 # 📝 Publications
