@@ -57,6 +57,10 @@ My research focuses on understanding and improving LLMs and multimodal LLMs, wit
 
 # 📝 Publications
 
+- Towards principled knowledge editing methods for large language model reasoning
+
+  Ningyu Zhang, Yunzhi Yao, …, **Zeping Yu**, …, Huajun Chen **Nature Machine Intelligence 2026**
+
 - Locate, steer, and improve: A practical survey of actionable mechanistic interpretability in large language models
 
   Hengyuan Zhang, Zhihao Zhang, …, **Zeping Yu**, …, Ngai Wong **ACL 2026 (Findings)**
