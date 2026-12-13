@@ -35,7 +35,7 @@ My research focuses on understanding and improving LLMs and multimodal LLMs, wit
 - **The University of Manchester** — PhD Researcher, Sep 2023 – Sep 2026  
   LLM & multimodal LLM post-train, mechanistic interpretability
 
-- **Tencent**
+- **Tencent Technology**
 
   - **Research Scientist**, Apr 2020 – Mar 2022  
     Deep learning, NLP, and graph neural networks
