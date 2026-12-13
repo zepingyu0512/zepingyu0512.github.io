@@ -73,10 +73,6 @@ My research focuses on understanding and improving LLMs and multimodal LLMs, wit
  
   **Zeping Yu**, Sophia Ananiadou **EMNLP 2024 (Main)**
 
-- Understanding and Mitigating Gender Bias in LLMs via Interpretable Neuron Editing
-
-  **Zeping Yu**, Sophia Ananiadou **Preprint**
-
 - Neuron-Level Knowledge Attribution in Large Language Models
 
   **Zeping Yu**, Sophia Ananiadou **EMNLP 2024 (Main)**
@@ -84,6 +80,10 @@ My research focuses on understanding and improving LLMs and multimodal LLMs, wit
 - How do Large Language Models Learn In-Context? Query and Key Matrices of In-Context Heads are Two Towers for Metric Learning
 
   **Zeping Yu**, Sophia Ananiadou **EMNLP 2024 (Main)**
+
+- Understanding and Mitigating Gender Bias in LLMs via Interpretable Neuron Editing
+
+  **Zeping Yu**, Sophia Ananiadou **Preprint**
 
 - Understanding Multimodal LLMs: the Mechanistic Interpretability of LLaVA in VQA
 
