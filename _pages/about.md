@@ -72,11 +72,11 @@ My research focuses on understanding and improving large language models. I foll
 
 - **Shanghai Jiao Tong University**, China
 
-  Master's degree, 2020
+  Master's degree, 2017 – 2020
 
 - **Shanghai Jiao Tong University**, China
 
-  Bachelor's degree
+  Bachelor's degree, 2013 – 2017
 
 # 📝 Publications
 
