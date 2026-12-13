@@ -20,9 +20,9 @@ redirect_from:
 
 # 📖 About Me
 
-I currently work as a Technical Expert at Huawei (TopMinds), focusing on multimodal LLM post-training and multi-teacher on-policy distillation. I received my PhD in Computer Science from the University of Manchester, supervised by Prof. Sophia Ananiadou. Previously, I worked as a Research Scientist at Tencent in Shanghai and received both my Bachelor's and Master's degrees from Shanghai Jiao Tong University, where I was supervised by Prof. Gongshen Liu.
+I currently work as a Technical Expert at Huawei (Topminds), focusing on multimodal LLM post-training and multi-teacher on-policy distillation. I received my PhD in Computer Science from the University of Manchester, supervised by Prof. Sophia Ananiadou. Previously, I worked as a Research Scientist at Tencent in Shanghai and received both my Bachelor's and Master's degrees from Shanghai Jiao Tong University, where I was supervised by Prof. Gongshen Liu.
 
-My research focuses on understanding and improving LLMs and multimodal LLMs. I follow a diagnose-and-improve paradigm, combining mechanistic interpretability with post-training. In particular, I am interested in understanding how model capabilities emerge, identifying the mechanisms behind their successes and failures, and translating mechanistic insights into more capable and reliable AI systems.
+My research focuses on understanding and improving LLMs and multimodal LLMs, with a particular interest in mechanistic interpretability and post-training. I follow a diagnose-and-improve paradigm, aiming to understand how model capabilities emerge, identify the mechanisms behind their successes and failures, and translate these insights into more capable and reliable AI systems.
 
 
 <span class='anchor' id='work-experience'></span>
@@ -38,30 +38,22 @@ My research focuses on understanding and improving LLMs and multimodal LLMs. I f
 - **Tencent**
 
   - **Research Scientist**, Apr 2020 – Mar 2022  
-    Deep learning and NLP, graph neural networks
+    Deep learning, NLP, and graph neural networks
 
   - **Research Intern**, Apr 2019 – Mar 2020  
-    Deep learning and NLP, graph neural networks
+    Deep learning, NLP, and graph neural networks
 
-- **Microsoft Research Asia Alumni** — Research Intern, Oct 2018 – Feb 2019  
-  Deep learning for NLP and recommender system
+- **Microsoft Research Asia (MSRA)** — Research Intern, Oct 2018 – Feb 2019  
+  Deep learning for NLP and recommender systems
 
 
 <span class='anchor' id='education'></span>
 
 # 🎓 Education
 
-- **The University of Manchester**, United Kingdom
-
-  PhD in Computer Science, 2023 – 2026
-
-- **Shanghai Jiao Tong University**, China
-
-  Master's degree, 2017 – 2020
-
-- **Shanghai Jiao Tong University**, China
-
-  Bachelor's degree, 2013 – 2017
+- **The University of Manchester** — PhD in Computer Science, 2023 – 2026
+- **Shanghai Jiao Tong University** — Master's degree, 2017 – 2020
+- **Shanghai Jiao Tong University** — Bachelor's degree, 2013 – 2017
 
 # 📝 Publications
 
@@ -79,7 +71,7 @@ My research focuses on understanding and improving LLMs and multimodal LLMs. I f
 
 - Understanding and Mitigating Gender Bias in LLMs via Interpretable Neuron Editing
 
-  **Zeping Yu**, Sophia Ananiadou **preprint**
+  **Zeping Yu**, Sophia Ananiadou **Preprint**
 
 - Neuron-Level Knowledge Attribution in Large Language Models
 
@@ -91,7 +83,7 @@ My research focuses on understanding and improving LLMs and multimodal LLMs. I f
 
 - Understanding Multimodal LLMs: the Mechanistic Interpretability of LLaVA in VQA
 
-  **Zeping Yu**, Sophia Ananiadou **preprint**
+  **Zeping Yu**, Sophia Ananiadou **Preprint**
 
 - CodeCMR: Cross-modal retrieval for function-level binary source code matching
 
