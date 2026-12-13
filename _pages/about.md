@@ -44,7 +44,7 @@ My research focuses on understanding and improving LLMs and multimodal LLMs, wit
     Deep learning, NLP, and graph neural networks
 
 - **Microsoft Research Asia (MSRA)** — Research Intern, Oct 2018 – Feb 2019  
-  Deep learning for NLP and recommender systems
+  Deep learning, NLP, and recommender systems
 
 
 <span class='anchor' id='education'></span>
